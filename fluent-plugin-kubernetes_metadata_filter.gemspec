@@ -25,7 +25,7 @@ Gem::Specification.new do |spec|
     end
   end
 
-  spec.required_ruby_version = '>= 2.7.0'
+  spec.required_ruby_version = '>= 3.2'
 
   spec.add_dependency 'fluentd', ['>= 0.14.0', '< 1.20']
   spec.add_dependency 'kubeclient', ['>= 4.0.0', '< 5.0.0']

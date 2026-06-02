@@ -15,6 +15,9 @@ GEM
     base64 (0.2.0)
     bigdecimal (3.1.9)
     bump (0.10.0)
+    bundler-audit (0.9.3)
+      bundler (>= 1.2.0)
+      thor (~> 1.0)
     cgi (0.4.2)
     charlock_holmes (0.7.9)
     codeclimate-test-reporter (0.6.0)
@@ -145,6 +148,7 @@ GEM
     strptime (0.2.5)
     test-unit (3.6.9)
       power_assert
+    thor (1.5.0)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
     tzinfo-data (1.2025.2)
@@ -167,6 +171,7 @@ PLATFORMS
 DEPENDENCIES
   bump
   bundler
+  bundler-audit
   codeclimate-test-reporter (< 1.0.0)
   copyright-header
   fluent-plugin-kubernetes_metadata_filter!
