@@ -29,5 +29,5 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency 'fluentd', ['>= 0.14.0', '< 1.20']
   spec.add_dependency 'kubeclient', ['>= 4.0.0', '< 5.0.0']
-  spec.add_dependency 'sin_lru_redux'
+  spec.add_dependency 'sin_lru_redux', '~> 2.5'
 end
